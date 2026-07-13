@@ -13,7 +13,6 @@ Desktop/Code)가 `host_prompt` 규칙대로 증감사유 충분성과 감사절�
 - **HTML 리포트** — 계정 조서 탭마다 위 3섹션 + 상단 PM·Threshold 표시 (md/xlsx도 지원)
 
 ## 설치 방법
-다른 컴퓨터에서는 명령어 두 줄로 설치·등록한다.
 ```bash
 # 1) 패키지 설치 — pyproject 기반, 감사절차 데이터(procedures_4000.json)까지 함께 설치됨
 pip install "git+https://github.com/cp4012-spec/audit-reviewer.git"
