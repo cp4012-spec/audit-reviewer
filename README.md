@@ -12,6 +12,8 @@ Desktop/Code)가 `host_prompt` 규칙대로 증감사유 충분성과 감사절�
 - **감사절차 체크리스트** — 한공회 4000 계정별 실증절차(**프로그램 내장, 별도 양식 불필요**) 대비 수행/미수행/해당없음
 - **HTML 리포트** — 계정 조서 탭마다 위 3섹션 + 상단 PM·Threshold 표시 (md/xlsx도 지원)
 
+📄 **결과물 예시**: [`examples/sample_report_hanbit.html`](examples/sample_report_hanbit.html) — 더미 회사(㈜한빛테크)로 생성한 실제 산출물. 내려받아 브라우저로 열면 된다(GitHub에서는 HTML이 바로 렌더링되지 않음).
+
 ## 설치 방법
 ```bash
 # 1) 패키지 설치 — pyproject 기반, 감사절차 데이터(procedures_4000.json)까지 함께 설치됨
