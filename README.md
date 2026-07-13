@@ -12,14 +12,10 @@ Desktop/Code)가 `host_prompt` 규칙대로 증감사유 충분성과 감사절�
 - **감사절차 체크리스트** — 한공회 4000 계정별 실증절차(**프로그램 내장, 별도 양식 불필요**) 대비 수행/미수행/해당없음
 - **HTML 리포트** — 계정 조서 탭마다 위 3섹션 + 상단 PM·Threshold 표시 (md/xlsx도 지원)
 
-## 빠른 시작
-Python 3.10+.
-```bash
-pip install -e .                                       # 또는: pip install openpyxl mcp
-python -m unittest discover -s tests -p "test_*.py"    # 46 케이스
-```
-
 ## 다른 환경/사용자 설치 (GitHub 배포 후)
+> ⚠️ **아직 GitHub에 올리기 전 — 아래 명령은 배포(push) 후에 동작한다.** 현재는 로컬 커밋만 된 상태이며,
+> GitHub 저장소를 만들어 push한 뒤 `<your-id>` 를 실제 계정/저장소로 바꾸면 그대로 쓸 수 있다.
+
 GitHub에 올린 뒤, 다른 컴퓨터에서는 명령어 두 줄로 설치·등록한다.
 ```bash
 # 1) 패키지 설치 — pyproject 기반, 감사절차 데이터(procedures_4000.json)까지 함께 설치됨
@@ -31,6 +27,13 @@ claude mcp add audit-reviewer -- python -m audit_reviewer.mcp_server
 ```
 pip 설치 시 패키지가 파이썬 경로에 들어가므로 `PYTHONPATH`·`cwd` 설정이 필요 없다
 (로컬 개발용 예시 config에는 소스 경로가 들어있지만, 배포판 설치에는 `command`/`args`만 있으면 된다).
+
+## 빠른 시작 (로컬 개발/테스트)
+Python 3.10+.
+```bash
+pip install -e .                                       # 또는: pip install openpyxl mcp
+python -m unittest discover -s tests -p "test_*.py"    # 46 케이스
+```
 
 ## Claude Desktop / Code 등록 (실사용)
 1. `pip install mcp`
