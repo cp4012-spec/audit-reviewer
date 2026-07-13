@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 런타임 산출물 (DB·리포트) — 배포/버전관리 제외
+*.db
+data/*.db
+reports/*.md
+reports/*.xlsx
+reports/*.html
+리뷰리포트_*.html
+PoC_*.html
+Phase1_*.html
+체크리스트_*.html
+
+# 샘플/임시
+samples/*.xlsx
+scratchpad/
+.DS_Store

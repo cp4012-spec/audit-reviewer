@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audit-reviewer"
+version = "0.1.0"
+description = "AI 감사조서 Reviewer — MCP 서버. '계산은 코드가, 판단은 AI가'. 한공회 4000 감사절차 내장, 증감분석·정산표대사·절차 체크리스트 HTML 리포트."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openpyxl>=3.1",
+    "mcp>=1.0",
+]
+
+[project.optional-dependencies]
+schema = ["jsonschema>=4.0"]
+
+[tool.setuptools]
+packages = ["audit_reviewer"]
+
+# 감사절차(한공회 4000) 내장 데이터는 반드시 패키지에 포함되어야 한다.
+[tool.setuptools.package-data]
+audit_reviewer = ["data/*.json"]

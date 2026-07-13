@@ -1,0 +1,15 @@
+{
+  "_comment": "Claude Desktop MCP 설정 예시 (설계서 6.6 나). %APPDATA%\\Claude\\claude_desktop_config.json 의 mcpServers 에 병합 후 Desktop 재시작. command 는 검증된 python 절대경로. 사전: 이 python 에 'pip install mcp' 완료.",
+  "mcpServers": {
+    "audit-reviewer": {
+      "command": "C:\\Users\\cp101\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+      "args": ["-m", "audit_reviewer.mcp_server"],
+      "cwd": "C:\\Users\\cp101\\OneDrive\\Desktop\\audit-reviewer-mvp",
+      "env": {
+        "PYTHONPATH": "C:\\Users\\cp101\\OneDrive\\Desktop\\audit-reviewer-mvp",
+        "AUDIT_DB": "C:\\Users\\cp101\\OneDrive\\Desktop\\audit-reviewer-mvp\\data\\audit.db",
+        "AUDIT_REPORTS": "C:\\Users\\cp101\\OneDrive\\Desktop\\audit-reviewer-mvp\\reports"
+      }
+    }
+  }
+}

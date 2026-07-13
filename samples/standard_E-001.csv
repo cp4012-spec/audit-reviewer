@@ -1,0 +1,10 @@
+engagement_id,source_doc_type,source_file,std_account_code,account_name,period,amount,unit,source_sheet,source_cell,note,qual_material_flag
+E-001,정산표,TB_FY25.xlsx,INV,재고자산,당기,9480000000,원,TB,C10,,
+E-001,정산표,TB_FY25.xlsx,INV,재고자산,전기,5000000000,원,TB,B10,,
+E-001,조서,WP_INV.xlsx,INV,재고자산,당기,9500000000,원,Lead,C12,,
+E-001,조서,WP_INV.xlsx,INV,재고자산,전기,5000000000,원,Lead,B12,,
+E-001,재무제표,FS_FY25.xlsx,INV,재고자산,당기,9480000000,원,BS,C5,,
+E-001,정산표,TB_FY25.xlsx,AR,매출채권,당기,3000000000,원,TB,C11,정상 범위 내 증가,
+E-001,정산표,TB_FY25.xlsx,AR,매출채권,전기,2900000000,원,TB,B11,,
+E-001,정산표,TB_FY25.xlsx,CASH,현금및현금성자산,당기,500000000,원,TB,C12,특수관계자 예금 포함,1
+E-001,정산표,TB_FY25.xlsx,CASH,현금및현금성자산,전기,480000000,원,TB,B12,,
