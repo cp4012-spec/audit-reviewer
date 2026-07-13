@@ -19,6 +19,19 @@ pip install -e .                                       # 또는: pip install ope
 python -m unittest discover -s tests -p "test_*.py"    # 46 케이스
 ```
 
+## 다른 환경/사용자 설치 (GitHub 배포 후)
+GitHub에 올린 뒤, 다른 컴퓨터에서는 명령어 두 줄로 설치·등록한다.
+```bash
+# 1) 패키지 설치 — pyproject 기반, 감사절차 데이터(procedures_4000.json)까지 함께 설치됨
+pip install "git+https://github.com/<your-id>/audit-reviewer.git"
+
+# 2) MCP 등록 — Claude Code(CLI)
+claude mcp add audit-reviewer -- python -m audit_reviewer.mcp_server
+#    또는 Claude Desktop: config/claude_desktop_mcp.example.json 참고
+```
+pip 설치 시 패키지가 파이썬 경로에 들어가므로 `PYTHONPATH`·`cwd` 설정이 필요 없다
+(로컬 개발용 예시 config에는 소스 경로가 들어있지만, 배포판 설치에는 `command`/`args`만 있으면 된다).
+
 ## Claude Desktop / Code 등록 (실사용)
 1. `pip install mcp`
 2. `config/claude_desktop_mcp.example.json` 을 Claude Desktop의 `claude_desktop_config.json` 의
