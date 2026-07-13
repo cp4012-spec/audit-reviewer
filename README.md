@@ -12,14 +12,11 @@ Desktop/Code)가 `host_prompt` 규칙대로 증감사유 충분성과 감사절�
 - **감사절차 체크리스트** — 한공회 4000 계정별 실증절차(**프로그램 내장, 별도 양식 불필요**) 대비 수행/미수행/해당없음
 - **HTML 리포트** — 계정 조서 탭마다 위 3섹션 + 상단 PM·Threshold 표시 (md/xlsx도 지원)
 
-## 다른 환경/사용자 설치 (GitHub 배포 후)
-> ⚠️ **아직 GitHub에 올리기 전 — 아래 명령은 배포(push) 후에 동작한다.** 현재는 로컬 커밋만 된 상태이며,
-> GitHub 저장소를 만들어 push한 뒤 `<your-id>` 를 실제 계정/저장소로 바꾸면 그대로 쓸 수 있다.
-
-GitHub에 올린 뒤, 다른 컴퓨터에서는 명령어 두 줄로 설치·등록한다.
+## 다른 환경/사용자 설치
+다른 컴퓨터에서는 명령어 두 줄로 설치·등록한다.
 ```bash
 # 1) 패키지 설치 — pyproject 기반, 감사절차 데이터(procedures_4000.json)까지 함께 설치됨
-pip install "git+https://github.com/<your-id>/audit-reviewer.git"
+pip install "git+https://github.com/cp4012-spec/audit-reviewer.git"
 
 # 2) MCP 등록 — Claude Code(CLI)
 claude mcp add audit-reviewer -- python -m audit_reviewer.mcp_server
